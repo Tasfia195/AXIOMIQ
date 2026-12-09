@@ -1,0 +1,5 @@
+.test-axiomiq.db
+axiomiq.db
+storage/
+.venv/
+.env

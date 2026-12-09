@@ -1,0 +1,9 @@
+.env
+backend/.env
+backend/storage
+backend/.test-storage
+frontend/.env.local
+node_modules
+.next
+__pycache__
+.venv
